@@ -1,0 +1,253 @@
+.vermelho {
+  background-color: red;
+  height: 200px;
+  width: 300px;
+}
+.azul {
+  background-color: blue;
+  height: 200px;
+  width: 300px;
+}
+
+#caixaverde {
+  /*pega atravez do id*/
+  height: 150px; /*altura*/
+  width: 150px; /*largura*/
+  background-color: green; /*cor fundo*/
+}
+
+h1 {
+  /* pega atravez da tag html */
+  color: yellow;
+}
+
+.caixa {
+  height: 300px;
+  width: 300px;
+  border: 2px solid red;
+  display: grid;
+  padding: 20px 10px 5px 8px;
+  padding-top: 25px;
+  padding-right: 38px;
+  padding-bottom: 23px;
+  padding-left: 22px;
+}
+
+.console {
+  background-color: blueviolet;
+  color: white;
+  height: 300px;
+  padding: 10px;
+  margin: 10px;
+}
+
+.linha {
+  display: inline-flex;
+}
+
+.bordavida {
+  border: 1px solid black;
+}
+
+.vida {
+  width: 100%;
+}
+
+.barravida {
+  width: 85%;
+  height: 10px;
+  background-color: green;
+}
+
+.texto{
+  color:brown;
+  width: 85%;
+  height: 10px;
+  font-size: 2rem;
+}
+
+.texto{
+  color:pink;
+  width:85%;
+  height:10px;
+  font-size:2rem;
+
+}
+
+img {
+  height: 200px;
+}
+
+.jogo {
+  display: inline-grid;
+}
+
+.personagem {
+  margin: 0px 63px;
+}
+
+.botoes{
+    margin: auto;
+}
+
+.quadrado {
+  height: 200px;
+  width: 200px;
+  background-color: green;
+  border-radius: 10px;
+}
+
+button:hover{
+  background-color:brown;
+}
+
+@keyframes rodar{
+  from{transform:rotate(0deg) ;}
+  to{transform:rotate (90deg) ;}
+}
+
+@keyframes rodar{
+  0%{background-color:yellow;}
+
+  50%{background-color:purple;}
+  
+  100%{background-color:red;}
+}
+
+.animacao{
+  animation: rodar 5s linear infinite;
+}
+
+@keyframes circulos{
+ 0%{
+  border-radius: 0px;
+ }
+
+ 100%{
+  border-radius: 100px;
+ }
+
+}
+
+.circulo{
+  animation: circulos 5s linear infinite;
+}
+
+.crescer{
+  width:100px;
+  height:30px;
+  background-color:brown;
+}
+
+@keyframes cresce{
+  0%, 100%{
+    transform:scale(1);
+  }
+
+  50% {
+    transform:scale(2);
+  }
+
+.crescer:hover{
+  animation:cresce 2s linear infinite;
+}
+
+/* Aplica a imagem de fundo ao body */
+/*fundo da pagina */
+.fundo {
+      width: 100%;
+      height: 300px;
+
+      background-image: url('https://img.goodfon.com/wallpaper/nbig/4/6e/tsifrovoe-iskusstvo-ii-iskusstvo-fantastika-gorod-budushchee.webp');;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      font-size: 24px;
+    }
+
+.cenario {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .superheroi, 
+  .magico {
+    position: absolute;
+    bottom: 50px;
+    font-size: 3rem;
+  }
+ /*superheroi*/
+
+  .superheroi {
+    left: -100px;
+    animation: voar 6s linear infinite;
+  }
+
+  @keyframes voar {
+  0% {
+    left: -100px;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+/* MAGO */
+
+
+  .magico {
+    right: 50px;
+    animation: balancar 2s ease-in-out infinite;
+  }
+
+  @keyframes balancar {
+  0% {
+    transform: rotate(-5deg);
+  }
+
+  50% {
+    transform: rotate(5deg);
+  }
+
+  100% {
+    transform: rotate(-5deg);
+  }
+}
+
+/* MAGIA */
+
+  .magia {
+    position: absolute;
+    bottom: 120px;
+    right: 120px;
+    font-size: 2rem;
+    opacity: 0;
+    animation: feitiço 2s ease-in-out infinite;
+  }
+
+  @keyframes feitico {
+  0% {
+    opacity: 0;
+    transform: scale(0);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(0);
+  }
+}
+
+  
