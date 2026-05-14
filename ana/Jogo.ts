@@ -52,8 +52,10 @@ jogadorDois.getImg();
 this.buscaComponenteHtml("jogadorUmNome")!.textContent=jogadorUm.nome;
 this.buscaComponenteHtml("jogadorDoisNome")!.textContent=jogadorDois.nome;
 
-this.buscaComponenteHtml("jogadorUmvida")!.textContent="HP:" + jogadorUm.getVida();
-this.buscaComponenteHtml("jogadorDoisvida")!.textContent="HP:" + jogadorDois.getVida();
+this.buscaComponenteHtml("jogadorUmvida")!.textContent=
+"HP:" + jogadorUm.getVida();
+this.buscaComponenteHtml("jogadorDoisvida")!.textContent=
+"HP:" + jogadorDois.getVida();
 }
 
 public esperaTempo(){
@@ -64,12 +66,16 @@ public esperaTempo(){
 }
 
 
-function construirjogo(){
-  let superhero: Superhero = new Superhero("superhero", 100, 100);
-  let magico: Magico = new Magico("Magico", 100, 100);
-  
-  let jogo: Jogo = new Jogo();
+function construirJogo() {
+  const superhero = new Superhero("Superhero", 100, 100);
+  const magico = new Magico("Magico", 100, 100);
+
+  const jogo = new Jogo();
   jogo.batalhar(superhero, magico);
 }
 
-document.getElementById("botaojogar")!.addEventListener("click", construirjogo);
+const botao = document.getElementById("botaojogar");
+
+if (botao) {
+  botao.addEventListener("click", construirJogo);
+}

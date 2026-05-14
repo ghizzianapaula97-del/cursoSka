@@ -1,21 +1,25 @@
-export abstract class funcionario{
-    
-        public nome:string="alan";
-        protectd salario:Number="0";
-        constructor(nome:string,salario:number)
-        this.nome= nome;
-        this.salario=salario;
+export abstract class Funcionario {
+  public nome: string = "alan";
+  protected salario: number = 0;
 
-abstract ganharaumento(salario:number);string;       
+  constructor(nome: string, salario: number) {
+    this.nome = nome;
+    this.salario = salario;
+  }
 
-Falar (){
+  abstract GanharAumento(salario: number): string;
+
+  Falar() {
     console.log(
-        "ola,me chamo alan" + this.nome + "meu salario é" + this.salario
+      "Olá, me chamo " + this.nome + " e meu salário é " + this.salario,
     );
-    getsalario (){
-        return this.salario;
-    }
-    setsalario (valor:number){
-        this.salario= valor ;
-    }
- 
+  }
+
+  getSalario() {
+    return this.salario;
+  }
+
+  setSalario(valor: number) {
+    this.salario = valor;
+  }
+}
