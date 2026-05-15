@@ -14,6 +14,6 @@ export class Magico extends personagem {
 
   public atacar(persona: personagem): void {
     console.log(`${this.nome} ata com magia o: ${persona.nome}`);
-    persona.sofrerAtaque(this.força);
+    persona.sofrerAtaque(this.força); 
   }
 }

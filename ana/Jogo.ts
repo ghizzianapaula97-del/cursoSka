@@ -58,6 +58,11 @@ this.buscaComponenteHtml("jogadorDoisvida")!.textContent=
 "HP:" + jogadorDois.getVida();
 }
 
+public GoodGame(jogadorUm:personagem,jogadorDois:personagem){
+  document.getElementById("imgjogadorUm") as HTMLImageElement).src=
+  jogadorUm.getImg();
+}
+
 public esperaTempo(){
   const milesegundos=1000;
   return new Promise( (x) =>setTimeout(x,milesegundos));
