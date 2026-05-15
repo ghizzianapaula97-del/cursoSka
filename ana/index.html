@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Minha Primeira Página</title>
+  </head>
+
+<body>
+  
+    <div class="cards">
+      <div class="escolha-personagem"></div>
+    </div>
+
+    <div class="jogo">
+      <div class="linha">
+        <div class="personagem">
+          <img
+            id="imgjogadorUm"
+            src="img/doctor-strange.png"
+            alt="Doctor Strange"
+          />
+
+          <p id="jogadorUmNome" class="texto">Doctor Strange</p>
+
+          <p id="jogadorUmvida">HP 100</p>
+
+          <div class="bordavida">
+            <div class="barravida" id="jogadorUmVidaPorcentagem"></div>
+          </div>
+        </div>
+      </div>
+
+      <div>VS</div>
+
+      <div class="personagem">
+        <img id="imgjogadorDois" src="img/shazam.png" alt="Shazam" />
+
+        <p id="jogadorDoisNome" class="texto">Shazam</p>
+
+        <p id="jogadorDoisvida">HP 100</p>
+
+        <div class="bordavida">
+          <div class="barravida" id="jogadorDoisVidaPorcentagem"></div>
+        </div>
+      </div>
+
+      <div class="botoes">
+        <button id="botaojogar">Jogar</button>
+        <div class="console" id="console"></div>
+      </div>
+    </div>
+
+    <div class="cenario">
+      <div class="superheroi"></div>
+      <div class="magico">
+        <div class="magia"></div>
+      </div>
+    </div>
+
+    <script src="jogo.js"></script>
+
+    <div class="fundo">
+    Conteúdo com imagem de fundo</div>
+    
+  </body>
+</html>
